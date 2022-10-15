@@ -1,4 +1,4 @@
-# COMBATEERS
+# Combateers
 
 In this Wiki I will outline the goals of the project and all of the important information around how this game will work.
 
