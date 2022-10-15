@@ -7,7 +7,7 @@ In this Wiki I will outline the goals of the project and all of the important in
 
 - Must be built mobile first
 - Must support 16:9 and 16:10 aspect ratios
-- Must be fully controllable through a controller. (UXinput first, anything else is a bonus.)
+- Must be fully controllable through a controller. (Xinput first, anything else is a bonus.)
 - Must be replayable
 - Must be easy to add new content.
 
