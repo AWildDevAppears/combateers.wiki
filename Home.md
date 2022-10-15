@@ -13,6 +13,6 @@ In this Wiki I will outline the goals of the project and all of the important in
 
 ## What is Combateers?
 
-Combateers is a Rogue-lite. THe main gameplay loop will revolve around entering dungeons, getting loot and then using the new loot to enter more difficult dungeons.
+Combateers is a Rogue-lite. The main gameplay loop will revolve around entering dungeons, getting loot and then using the new loot to enter more difficult dungeons.
 
 Death is semi permanent in Combnateers. When an adventurer dies, all of their levels and loot is lost. The player will return to the tavern to hire a new adventurer and will have to start again with them. Any loot stored in the players base will be retained and the player will be able to use this gear on their new character (Provided the character is high enough level, TBD).
